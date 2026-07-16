@@ -3,76 +3,120 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI Resume Tailor - CV Freelance par IA</title>
+    <title>AI Resume Tailor | CV Freelance Optimisé par IA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
     <style>
+        :root {
+            --primary: #3498db;
+            --dark: #2c3e50;
+            --light: #ecf0f1;
+        }
         body {
-            font-family: 'Arial', sans-serif;
-            background-color: #f9f9f9;
+            font-family: 'Poppins', sans-serif;
+            background: var(--light);
             margin: 0;
             padding: 0;
-            color: #333;
+            color: var(--dark);
         }
-        .container {
-            max-width: 800px;
-            margin: 50px auto;
-            padding: 20px;
-            background: white;
-            border-radius: 10px;
-            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        .hero {
+            background: linear-gradient(135deg, var(--primary), #2c3e50);
+            color: white;
+            padding: 80px 20px;
             text-align: center;
         }
-        h1 {
-            color: #2c3e50;
-            font-size: 2.5em;
+        .hero h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
         }
-        p {
-            color: #7f8c8d;
+        .hero p {
             font-size: 1.2em;
-            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto 30px;
         }
         .btn {
             display: inline-block;
-            background: linear-gradient(45deg, #3498db, #2c3e50);
-            color: white;
-            padding: 15px 30px;
+            background: white;
+            color: var(--primary);
+            padding: 15px 35px;
+            border-radius: 50px;
+            font-weight: 600;
             text-decoration: none;
-            border-radius: 5px;
-            font-weight: bold;
-            margin: 20px 0;
             transition: all 0.3s;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
         }
         .btn:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
         }
-        .social-proof {
-            margin: 30px 0;
+        .features {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .feature-card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        .feature-card h3 {
+            color: var(--primary);
+        }
+        .testimonials {
+            background: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .testimonial {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            background: var(--light);
+            border-radius: 10px;
             font-style: italic;
-            color: #95a5a6;
         }
         .footer {
-            margin-top: 50px;
-            color: #95a5a6;
-            font-size: 0.9em;
+            background: var(--dark);
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>🚀 Génère un CV freelance optimisé par IA</h1>
-        <p>Plus de <strong>500 freelances</strong> utilisent déjà notre outil pour obtenir <strong>2x plus de missions</strong> sur Upwork, Malt et Fiverr.</p>
+    <section class="hero">
+        <h1>🚀 Ton CV freelance optimisé par IA</h1>
+        <p>Plus de <strong>1 000 freelances</strong> ont boosté leurs candidatures avec notre outil. Génère un CV **optimisé pour les ATS** (Upwork, Malt, Fiverr) en 30 secondes.</p>
+        <a href="https://forms.gle/EXEMPLE" class="btn">Essaie gratuitement</a>
+    </section>
 
-        <a href="https://forms.gle/EXEMPLE" class="btn">Rejoins la liste d’attente (gratuit)</a>
-
-        <div class="social-proof">
-            "Grâce à AI Resume Tailor, j’ai obtenu 3 missions en 1 semaine !" – Marie, Développeuse React
+    <section class="features">
+        <div class="feature-card">
+            <h3>⚡ Génération Instantanée</h3>
+            <p>Pas besoin de passer des heures à rédiger ton CV. Notre IA le génère en un clic.</p>
         </div>
+        <div class="feature-card">
+            <h3>🎯 Optimisé pour les ATS</h3>
+            <p>Nos CVs sont conçus pour passer les algorithmes de sélection des plateformes freelance.</p>
+        </div>
+        <div class="feature-card">
+            <h3>💰 Plus de missions</h3>
+            <p>Les freelances qui utilisent notre outil obtiennent en moyenne <strong>2x plus de missions</strong>.</p>
+        </div>
+    </section>
 
-        <p><small>✨ Fonctionne avec : Upwork, Malt, Fiverr, LinkedIn, Toptal.</small></p>
-    </div>
+    <section class="testimonials">
+        <div class="testimonial">
+            <p>"Grâce à AI Resume Tailor, j’ai obtenu 5 missions en 2 semaines sur Upwork. Mon CV est enfin visible par les recruteurs !"</p>
+            <strong>— Thomas, Développeur Full-Stack</strong>
+        </div>
+    </section>
 
-    <div class="footer">
-        <p>© 2026 AI Resume Tailor – Tous droits réservés | <a href="#" style="color: #3498db;">Contact</a></p>
-    </div>
+    <footer class="footer">
+        <p>© 2026 AI Resume Tailor | <a href="#" style="color: var(--primary);">Contact</a> | <a href="#" style="color: var(--primary);">Mentions légales</a></p>
+    </footer>
 </body>
 </html>
